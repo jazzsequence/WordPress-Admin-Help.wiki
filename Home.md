@@ -1,0 +1,1 @@
+Welcome to the WordPress-Admin-Help wiki!
