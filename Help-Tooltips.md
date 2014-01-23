@@ -1,8 +1,8 @@
-# How is content displayed in Help Tooltips #
+## How is content displayed in Help Tooltips ##
 
 Ah-O2 utilizes the JQuery UI Tooltips object to create and display Help Content on the various Administrative Pages. As WordPress does not currently have a concept of Help Tooltips any and all tooltip content are added by the Ah-O2 project. To have tooltips display within the administration page you need to declare JS code to identify the DOM element the tooltip will be displayed on and add the content to be displayed in PHP to allow for localization.
 
-# Where do I find the JS/PHP files that are used for Help Tooltips #
+## Where do I find the JS/PHP files that are used for Help Tooltips ##
 
 To maintain ease of adding new tooltips we have segregated the content and JS based on the slug of the Administrative Page. 
 
@@ -10,7 +10,7 @@ JavaScript files will be found witin the js folder of the plugin and have the fo
 
 PHP Content files will be found within the docs folder and have the format [slug]-tips.php for example: edit-post-tips.php, plugins-tips.php
 
-# How do I create a new Tooltip #
+## How do I create a new Tooltip ##
 
 To add a new Help Tooltip to the page you add an entry to the AdminHelp object in Javascript. The add function takes an array as input so you can comma separate as many tooltips that you want for the page. The tooltip is defined by using 3 parameters.
 
@@ -43,7 +43,7 @@ jQuery(function( $ ) {
 
 You can add as many Help Tooltips as desired for the page.
 
-# Where do I define the Help Tooltip Content? #
+## Where do I define the Help Tooltip Content? ##
 
 The content for tooltips can be defined in the associated docs/[slug]-tips.php file. If no file exists for your page you can simply copy an existing file and rename it to have the correct syntax. In the file you simply define the content you want for the specified tooltip into the tooltip_help_content array.
 
