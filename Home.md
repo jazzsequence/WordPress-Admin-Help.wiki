@@ -1,5 +1,10 @@
-Welcome to the WordPress-Admin-Help wiki!
+#AH-O<sub>2</sub> Wiki Main
 
-[Help Overviews](https://github.com/jazzsequence/WordPress-Admin-Help/wiki/Help-Overview)
+### Overview
+The wiki pages for AH-O<sub>2</sub> are intended to help familiarize contributors with the two main tools that AH-O<sub>2</sub> adds to the WordPress admin.
 
-[Help Tooltips](https://github.com/jazzsequence/WordPress-Admin-Help/wiki/Help-Tooltips)
+[Help Overviews](https://github.com/jazzsequence/WordPress-Admin-Help/wiki/Help-Overview)  
+A description of the Help Overviews added by AH-O<sub>2</sub> and how to add new content to the overviews.
+
+[Help Tooltips](https://github.com/jazzsequence/WordPress-Admin-Help/wiki/Help-Tooltips)  
+A description of the help tooltips added by AH-O<sub>2</sub> and how to add new tooltips to the WordPress admin.
