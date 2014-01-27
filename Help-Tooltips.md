@@ -2,6 +2,10 @@
 
 Ah-O2 utilizes the JQuery UI Tooltips object to create and display Help Content on the various Administrative Pages. As WordPress does not currently have a concept of Help Tooltips any and all tooltip content are added by the Ah-O2 project. To have tooltips display within the administration page you need to declare JS code to identify the DOM element the tooltip will be displayed on and add the content to be displayed in PHP to allow for localization.
 
+## I want to add new tooltips, but I don't know where to start ##
+
+We have a handy-dandy [spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0ArMlUQ8mfETvdFFsb3lUWFN6T1UwSi05djN6a3JleGc&usp=sharing) prepared that outlines all the admin pages and what they need. This is sort of all-purpose, but right now we're using it to mark admin pages as done as far as tooltips go as well as allowing people to "claim" an admin page.
+
 ## Where do I find the JS/PHP files that are used for Help Tooltips ##
 
 To maintain ease of adding new tooltips we have segregated the content and JS based on the slug of the Administrative Page. 
