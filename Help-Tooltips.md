@@ -10,7 +10,7 @@ We have a handy-dandy [spreadsheet](https://docs.google.com/spreadsheet/ccc?key=
 
 To maintain ease of adding new tooltips we have segregated the content and JS based on the slug of the Administrative Page. 
 
-JavaScript files will be found witin the js folder of the plugin and have the format adminhelp-[slug].js for example: admin-help-plugins.js, adminelp-edit-post.js
+JavaScript files will be found witin the js folder of the plugin and have the format adminhelp-[slug].js for example: adminhelp-plugins.js, adminhelp-edit-post.js
 
 PHP Content files will be found within the docs folder and have the format [slug]-tips.php for example: edit-post-tips.php, plugins-tips.php
 
