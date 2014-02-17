@@ -6,13 +6,19 @@ Ah-O2 utilizes the JQuery UI Tooltips object to create and display Help Content 
 
 We have a handy-dandy [spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0ArMlUQ8mfETvdFFsb3lUWFN6T1UwSi05djN6a3JleGc&usp=sharing) prepared that outlines all the admin pages and what they need. This is sort of all-purpose, but right now we're using it to mark admin pages as done as far as tooltips go as well as allowing people to "claim" an admin page.
 
-## Where do I find the JS/PHP files that are used for Help Tooltips ##
+## How do I add tooltips to a new admin page? ##
 
-To maintain ease of adding new tooltips we have segregated the content and JS based on the slug of the Administrative Page. 
+To maintain ease of adding new tooltips we have segregated the content and JS based on the screen ID of the Administrative Page. 
 
 JavaScript files will be found witin the js folder of the plugin and have the format adminhelp-[slug].js for example: adminhelp-plugins.js, adminhelp-edit-post.js
 
 PHP Content files will be found within the docs folder and have the format [slug]-tips.php for example: edit-post-tips.php, plugins-tips.php
+
+In most cases, the page slug will be the same as the screen ID (for example, `plugins.php` corresponds to screen ID, `plugins`). In others, that won't be the case. In order to identify which screen ID is in use on any given page, you can add this line to `class-ah-o2-admin.php` around line 152 right below `$screen = get_current_screen()`:
+
+    var_dump($screen->id);
+
+The screen ID will be dumped at the top of the admin page and that is the slug that you will need to use to create the doc and js file.
 
 ## How do I create a new Tooltip ##
 
