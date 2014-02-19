@@ -20,6 +20,8 @@ In most cases, the page slug will be the same as the screen ID (for example, `pl
 
 The screen ID will be dumped at the top of the admin page and that is the slug that you will need to use to create the doc and js file.
 
+You can also check the [Admin Screen Reference](http://codex.wordpress.org/Plugin_API/Admin_Screen_Reference) page for screen IDs.
+
 ## How do I create a new Tooltip ##
 
 To add a new Help Tooltip to the page you add an entry to the AdminHelp object in Javascript. The add function takes an array as input so you can comma separate as many tooltips that you want for the page. The tooltip is defined by using 3 parameters.
