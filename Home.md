@@ -1,5 +1,7 @@
 #AH-O<sub>2</sub> Wiki Main
 
+> **This project is no longer in development.** You may fork the code for use in your own project, but we are no longer accepting issues or pull requests and it's recommended that you deactivate the plugin if you have it in use.
+
 ### Overview
 The wiki pages for AH-O<sub>2</sub> are intended to help familiarize contributors with the two main tools that AH-O<sub>2</sub> adds to the WordPress admin.
 
